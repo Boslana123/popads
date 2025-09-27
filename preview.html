@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iPhone Preview</title>
+<style>
+  body {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#1a1a1a;
+    margin:0;
+    font-family: sans-serif;
+  }
+
+  /* iPhone frame */
+  .iphone-frame {
+    width:390px; /* ширина iPhone 14 Pro */
+    height:844px; /* высота iPhone 14 Pro */
+    background: #000;
+    border-radius:60px;
+    padding:40px 0 60px 0; /* под рамку */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    position: relative;
+  }
+
+  /* Динамик сверху */
+  .iphone-frame::before {
+    content:"";
+    position:absolute;
+    top:12px;
+    left:50%;
+    transform:translateX(-50%);
+    width:60px;
+    height:6px;
+    background:#333;
+    border-radius:3px;
+  }
+
+  /* Камера */
+  .iphone-frame::after {
+    content:"";
+    position:absolute;
+    top:12px;
+    left:calc(50% + 40px);
+    width:10px;
+    height:10px;
+    background:#222;
+    border-radius:50%;
+  }
+
+  /* экран внутри рамки */
+  .screen {
+    width:100%;
+    height:100%;
+    border-radius:40px;
+    overflow:hidden;
+    background:#fff;
+  }
+
+  iframe {
+    width:100%;
+    height:100%;
+    border:none;
+  }
+</style>
+</head>
+<body>
+
+<div class="iphone-frame">
+  <div class="screen">
+    <!-- сюда вставляем свой лендинг -->
+    <iframe src="your-landing.html"></iframe>
+  </div>
+</div>
+
+</body>
+</html>
