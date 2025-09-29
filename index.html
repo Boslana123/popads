@@ -3,193 +3,173 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Gambler — $1000 Bonus</title>
-<meta name="description" content="Get $1000 bonus instantly. Safe and fast."/>
+<title>DRACOSWEB.COM — $999 Bonus</title>
+<meta name="description" content="Get $999 bonus instantly. Safe and fast."/>
 <style>
-  :root{
-    --bg-dark:#0b0f10;
-    --accent:#00d68f;
-    --accent-2:#00a86b;
-    --muted:rgba(255,255,255,0.75);
-    --max-w:1200px;
-    font-family: Inter, system-ui, -apple-system, "Roboto", "Helvetica Neue", Arial, sans-serif;
-  }
-  *{box-sizing:border-box}
-  html,body{height:100%;margin:0}
-  body{
-    background:var(--bg-dark); color:#fff;
-    display:flex; align-items:center; justify-content:center;
-    padding:18px;
-    overflow:hidden;
-  }
+:root{
+  --bg-dark:#0b0f10;
+  --accent:#00d68f;
+  --accent-2:#00a86b;
+  --muted:rgba(255,255,255,0.65);
+  --max-w:1200px;
+  font-family: Inter, system-ui, -apple-system, "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  background:var(--bg-dark); color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  padding:18px; overflow:hidden;
+}
+.wrap{width:100%;max-width:var(--max-w); margin:0 auto; position:relative}
 
-  .wrap{width:100%;max-width:var(--max-w); margin:0 auto; position:relative}
+.hero{
+  position:relative;
+  height:86vh; min-height:640px;
+  border-radius:20px; overflow:hidden;
+  box-shadow: 0 30px 80px rgba(2,6,23,0.7);
+}
+.hero img.bg-img{
+  position:absolute; top:0; left:0;
+  width:100%; height:100%;
+  object-fit:cover;
+  z-index:0;
+  filter:brightness(0.6);
+}
+.hero::before{
+  content:""; position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(3,7,10,0.6) 0%, rgba(3,7,10,0.7) 45%, rgba(3,7,10,0.85) 100%);
+  z-index:1;
+}
 
-  .hero{
-    position:relative;
-    height:86vh;
-    min-height:640px;
-    border-radius:20px;
-    overflow:hidden;
-    box-shadow: 0 30px 80px rgba(2,6,23,0.7);
-  }
-  .hero img.bg-img{
-    position:absolute;
-    top:0; left:0;
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    z-index:0;
-    filter:brightness(0.6); /* затемняем фон */
-  }
-  .hero::before{
-    content:"";
-    position:absolute; inset:0;
-    background: linear-gradient(180deg, rgba(3,7,10,0.6) 0%, rgba(3,7,10,0.7) 45%, rgba(3,7,10,0.85) 100%);
-    z-index:1;
-  }
+.topbar{
+  position:absolute; top:18px; left:18px; right:18px; z-index:20;
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:52px;height:52px;border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,0.08);
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+.brand .title{font-weight:800;font-size:1.05rem;letter-spacing:0.4px}
 
-  .topbar{
-    position:absolute; top:18px; left:18px; right:18px; z-index:20;
-    display:flex; align-items:center; justify-content:space-between; gap:12px;
-  }
-  .brand{display:flex;align-items:center;gap:12px}
-  .logo{
-    width:52px;height:52px;border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,0.08);
-    background:linear-gradient(135deg,var(--accent),var(--accent-2));
-  }
-  .logo img{width:100%;height:100%;object-fit:cover;display:block}
-  .brand .title{font-weight:800;font-size:1.05rem;letter-spacing:0.4px}
-  .get-btn{
-    background:linear-gradient(90deg,var(--accent),var(--accent-2)); 
-    color:#062717; padding:10px 16px;border-radius:12px;font-weight:800;
-    border:none;cursor:pointer;
-    box-shadow:0 12px 30px rgba(0,214,143,0.12);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-    animation: pulse 2s infinite;
-  }
-  .get-btn:hover{
-    transform: scale(1.08);
-    box-shadow:0 20px 60px rgba(0,214,143,0.3);
-  }
-  @keyframes pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.05); }
-  }
+.get-btn{
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));
+  color:#062717; padding:10px 16px;border-radius:12px;font-weight:800;
+  border:none;cursor:pointer;
+  box-shadow:0 12px 30px rgba(0,214,143,0.12);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: pulse 2s infinite;
+}
+.get-btn:hover{
+  transform: scale(1.08);
+  box-shadow:0 20px 60px rgba(0,214,143,0.3);
+}
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 
-  .hero-center{
-    position:absolute; inset:0; z-index:10; display:flex; align-items:center; justify-content:center; pointer-events:none;
-  }
-  .center-inner{
-    width:min(980px,92%);
-    text-align:center; pointer-events:auto;
-  }
+.hero-center{
+  position:absolute; inset:0; z-index:10;
+  display:flex; align-items:center; justify-content:center;
+  pointer-events:none;
+}
+.center-inner{
+  width:min(980px,92%);
+  text-align:center;
+  pointer-events:auto;
+}
 
-  .eyebrow{font-weight:700; color:var(--muted); text-transform:uppercase; letter-spacing:1.6px; font-size:13px; margin-bottom:6px}
-  .big-title{
-    font-size:88px; line-height:0.9; font-weight:900; color:#fff;
-    text-transform:uppercase; margin:0 0 12px;
-    text-shadow: 0 30px 60px rgba(0,0,0,0.6);
-    animation: fadeIn 2s ease forwards;
-    opacity:0;
-  }
-  .subhead{font-size:22px;color:rgba(255,255,255,0.9); margin-bottom:18px; animation: fadeIn 2s ease 0.5s forwards; opacity:0;}
-  .badge-row{display:flex; gap:12px; justify-content:center; margin-top:8px; flex-wrap:wrap}
+.eyebrow{
+  font-weight:600; 
+  color:var(--muted); 
+  text-transform:uppercase; 
+  letter-spacing:1.2px; 
+  font-size:16px; 
+  margin-bottom:10px;
+}
 
-  .big-bonus{
-    display:inline-flex; align-items:center; gap:12px; background: rgba(255,255,255,0.06);
-    padding:12px 22px; border-radius:999px; color:#fff; font-weight:800; font-size:20px;
-    box-shadow:0 8px 30px rgba(0,0,0,0.5);
-  }
+.big-title{
+  font-size:88px; line-height:0.9; font-weight:900; color:#fff;
+  text-transform:uppercase; margin:0 0 12px;
+  text-shadow: 0 30px 60px rgba(0,0,0,0.6);
+  animation: fadeIn 2s ease forwards; opacity:0;
+}
 
-  .play-wrap{margin-top:22px}
-  .play-btn{
-    width:160px;height:160px;border-radius:999px;background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
-    display:inline-grid;place-items:center; border:1px solid rgba(255,255,255,0.06); cursor:pointer; 
-    box-shadow:0 20px 60px rgba(0,0,0,0.6);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    animation: pulse 2s infinite;
-  }
-  .play-btn:hover{
-    transform: scale(1.04);
-    box-shadow:0 25px 70px rgba(0,214,143,0.3);
-  }
-  .play-inner{
-    width:120px;height:120px;border-radius:999px;background:linear-gradient(180deg,var(--accent),var(--accent-2)); 
-    display:grid;place-items:center;
-    box-shadow:0 12px 30px rgba(0,214,143,0.2);
-  }
-  .play-inner svg{width:44px;height:44px;fill:#042a1f}
+#timer{
+  font-family: 'Roboto Mono', monospace;
+  font-size:48px; font-weight:800; color:var(--accent); margin-top:12px;
+  letter-spacing:2px; text-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  animation: fadeIn 2s ease 0.5s forwards; opacity:0;
+}
 
-  /* Мягкое свечение по бокам (уменьшено) */
-  .side-glow {
-    position: absolute;
-    top:0;
-    bottom:0;
-    width:40px; /* ещё уже */
-    background: linear-gradient(to right, rgba(0,214,143,0.1), transparent); /* чуть прозрачнее */
-    z-index:2;
-    pointer-events:none;
-  }
-  .side-glow.right {
-    right:0;
-    transform: scaleX(-1);
-  }
+.badge-row{display:flex; gap:12px; justify-content:center; margin-top:8px; flex-wrap:wrap}
+.big-bonus{
+  display:inline-flex; align-items:center; gap:12px; background: rgba(255,255,255,0.06);
+  padding:12px 22px; border-radius:999px; color:#fff; font-weight:800; font-size:20px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.5);
+}
 
-  @keyframes fadeIn {
-    0% { opacity:0; transform: translateY(20px);}
-    100% { opacity:1; transform: translateY(0);}
-  }
+.play-wrap{margin-top:22px}
+.play-btn{
+  width:160px;height:160px;border-radius:999px;background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  display:inline-grid;place-items:center; border:1px solid rgba(255,255,255,0.06); cursor:pointer;
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease; animation: pulse 2s infinite;
+}
+.play-btn:hover{
+  transform: scale(1.04);
+  box-shadow:0 25px 70px rgba(0,214,143,0.3);
+}
+.play-inner{
+  width:120px;height:120px;border-radius:999px;background:linear-gradient(180deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;
+  box-shadow:0 12px 30px rgba(0,214,143,0.2);
+}
+.play-inner svg{width:44px;height:44px;fill:#042a1f}
 
-  @media (max-width:900px){
-    .big-title{font-size:48px}
-    .play-btn{width:140px;height:140px}
-    .play-inner{width:100px;height:100px}
-  }
-  @media (max-width:520px){
-    .hero{height:86vh; min-height:520px}
-    .big-title{font-size:34px}
-    .subhead{font-size:16px}
-  }
+.side-glow { position: absolute; top:0; bottom:0; width:40px; background: linear-gradient(to right, rgba(0,214,143,0.1), transparent); z-index:2; pointer-events:none; }
+.side-glow.right { right:0; transform: scaleX(-1); }
+
+@keyframes fadeIn { 0% { opacity:0; transform: translateY(20px);} 100% { opacity:1; transform: translateY(0);} }
+@media (max-width:900px){ .big-title{font-size:48px} .play-btn{width:140px;height:140px} .play-inner{width:100px;height:100px} #timer{font-size:36px;} }
+@media (max-width:520px){ .hero{height:86vh; min-height:520px} .big-title{font-size:34px} #timer{font-size:28px;} }
 </style>
 </head>
 <body>
 
 <div class="wrap">
-  <section class="hero" aria-label="promo hero">
+  <section class="hero">
     <img class="bg-img" src="hero.jpg" alt="Hero background">
-
     <div class="side-glow left"></div>
     <div class="side-glow right"></div>
 
     <div class="topbar">
       <div class="brand">
-        <div class="logo"><img src="logo.png" alt="Gambler"></div>
-        <div class="title">Gambler</div>
+        <div class="logo"><img src="logo.png" alt="DRACOSWEB.COM"></div>
+        <div class="title">DRACOSWEB.COM</div>
       </div>
       <div style="display:flex;gap:10px;align-items:center">
-        <button class="get-btn" id="getMain">Get $1000</button>
+        <button class="get-btn" id="getMain">Sign Up</button>
       </div>
     </div>
 
     <div class="hero-center">
       <div class="center-inner">
-        <div class="eyebrow">Register and claim real money</div>
-        <h1 class="big-title">We give <span style="color:var(--accent)">1000$</span></h1>
-        <div class="subhead">Create an account now and grab your $1000 welcome bonus</div>
+        <div class="eyebrow">Register and Get Your Bonus</div>
+        <h1 class="big-title">CLAIM <span style="color:var(--accent)">$999</span></h1>
+        <div id="timer"></div>
 
         <div class="badge-row" aria-hidden="true">
-          <div class="big-bonus">$1000 <span style="opacity:0.8;font-weight:600;margin-left:6px;font-size:12px">welcome bonus</span></div>
+          <div class="big-bonus">$999 <span style="opacity:0.8;font-weight:600;margin-left:6px;font-size:12px">welcome bonus</span></div>
         </div>
 
         <div class="play-wrap">
-          <button class="play-btn" id="playBtn" title="Get Bonus">
+          <button class="play-btn" id="playBtn">
             <div class="play-inner" aria-hidden="true">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v18l15-9z"/></svg>
             </div>
           </button>
         </div>
-
       </div>
     </div>
 
@@ -197,9 +177,22 @@
 </div>
 
 <script>
-  document.getElementById('getMain').addEventListener('click', ()=>{ window.location.href='https://GambLand.space'; });
-  document.getElementById('playBtn').addEventListener('click', ()=>{ window.location.href='https://GambLand.space'; });
+document.getElementById('getMain').addEventListener('click', ()=>{ window.location.href='https://dracosweb.com/auth/register'; });
+document.getElementById('playBtn').addEventListener('click', ()=>{ window.location.href='https://dracosweb.com/auth/register'; });
+
+// Таймер 3 часа
+let countdown = 3*60*60; // 3 hours in seconds
+const timerEl = document.getElementById('timer');
+function updateTimer(){
+  let h = Math.floor(countdown/3600);
+  let m = Math.floor((countdown%3600)/60);
+  let s = countdown%60;
+  timerEl.textContent = `${h.toString().padStart(2,'0')}:${m.toString().padStart(2,'0')}:${s.toString().padStart(2,'0')}`;
+  if(countdown>0){ countdown--; setTimeout(updateTimer,1000); }
+}
+updateTimer();
 </script>
 </body>
 </html>
+
 
